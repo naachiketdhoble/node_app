@@ -2,12 +2,12 @@ pipeline {
     agent any
     
     tools {
-        nodejs 'NodeJS-20'
+        nodejs 'nodejs'
     }
 
     environment {
         IMAGE_NAME = "node-demo-app"
-        DOCKER_REPO = "mayurmwagh/node-demo-sample"
+        DOCKER_REPO = "naachiketdhoble020904/node-demo-sample"
         CONTAINER_NAME = "node-demo-container"
     }
     stages {
