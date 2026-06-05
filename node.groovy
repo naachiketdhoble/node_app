@@ -2,7 +2,7 @@ pipeline {
     agent any
     
     tools {
-        nodejs 'Node_JS'
+        nodejs 'Node_js'
     }
 
     environment {
